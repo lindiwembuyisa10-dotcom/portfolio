@@ -2,6 +2,8 @@
 /*media queries code reference: https://gist.github.com/gokulkrishh/242e68d1ee94ad05f488*/
 /*MOBILE-FOCUSED*/
 
+@import url(https://db.onlinewebfonts.com/c/c5fd0c61946281161e63ad9687a5b5d4?family=Europa+Nuova+Bold);
+
 @font-face {
     font-family: "Europa Nuova Bold";
     src: url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.eot");
