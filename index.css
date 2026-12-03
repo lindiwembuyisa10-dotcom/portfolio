@@ -1,17 +1,12 @@
 /*css-stylesheet*/
 /*media queries code reference: https://gist.github.com/gokulkrishh/242e68d1ee94ad05f488*/
 /*MOBILE-FOCUSED*/
-
-@import url(https://db.onlinewebfonts.com/c/c5fd0c61946281161e63ad9687a5b5d4?family=Europa+Nuova+Bold);
-
-@font-face {
-    font-family: "Europa Nuova Bold";
-    src: url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.eot");
-    src: url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.eot?#iefix")format("embedded-opentype"),
-    url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.woff2")format("woff2"),
-    url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.woff")format("woff"),
-    url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.ttf")format("truetype"),
-    url("https://db.onlinewebfonts.com/t/c5fd0c61946281161e63ad9687a5b5d4.svg#Europa Nuova Bold")format("svg");
+:root {
+  font-family: Inter, sans-serif;
+  font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
+}
+@supports (font-variation-settings: normal) {
+  :root { font-family: InterVariable, sans-serif; }
 }
 
 
@@ -20,7 +15,7 @@
 	padding: 0;
 	box-sizing: border-box;
     cursor: url("Images/Select.png"), auto;
-	font-family: "Europa Nuova Bold";
+	font-family: "Inter";
 
 }
 
@@ -28,7 +23,6 @@ body{
     background-color: #040404;
     color: #FCFCF2;
     padding-left: 0.6rem;
-    padding-right: 0.6rem;
     
 }
 
@@ -407,14 +401,14 @@ a:hover{
     /*About-Section*/
 .about{
 	color: #FCFCF2;
-	font-size: 1.6rem;
+	font-size: 1.5rem;
     padding-top: 0;
 }
 
 /*Contact-Section*/
 .contact {
     display: flex;
-    font-size: 1.4rem;
+    font-size: 1.1rem;
     padding-top: 2px;
     padding-left: 2px;
     gap: 0.4rem;
@@ -439,22 +433,22 @@ a:hover{
 }
 /*Projects-Section*/
 .project-container{
-    font-size: 1.6rem;
+    font-size: 1.5rem;
     display: flex;
     gap: 0.4rem;
     
 
 }
 .project-title{
-    font-size:1.4rem;
+    font-size:1.1rem;
     flex : 1;
 
 }
 .last-update {
-    font-size: 1rem;
+    font-size: 0.9rem;
 }
 .copyright{
-    font-size: 1rem;
+    font-size: 0.9rem;
 }
   
 }
